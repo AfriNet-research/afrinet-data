@@ -1,0 +1,14 @@
+station_id,station_name,country,latitude,longitude,status
+afrinet002,Limpopo,South Africa,-23.96,29.04,active
+afrinet003,Kolea,Algeria,36.61,2.79,active
+afrinet004,Cairo,Egypt,30.09,31.31,active
+afrinet005,Nairobi,Kenya,-1.24,36.84,active
+afrinet006,Thiès,Senegal,14.82,-16.92,active
+afrinet007,Bizerte,Tunisia,37.23,9.58,active
+afrinet008,Accra,Ghana,5.56,-0.19,active
+afrinet009,Monastir,Tunisia,35.73,10.82,active
+afrinet010,Lagos,Nigeria,6.46,3.40,inactive
+afrinet011,Lomé,Togo,6.14,1.22,inactive
+afrinet012,Miliana,Algeria,36.30,2.24,inactive
+afrinet013,Tunis,Tunisia,36.82,10.18,inactive
+afrinet014,Sunyani,Ghana,7.34,-2.33,inactive
